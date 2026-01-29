@@ -1,4 +1,4 @@
-# claude-skill-wp-woocommerce
+# wp-woocommerce-claude-skill
 
 WooCommerce development skill covering custom product types, payment gateways, shipping methods, HPOS, REST API extensions, cart/checkout customization, and Blocks integration.
 
@@ -7,7 +7,7 @@ WooCommerce development skill covering custom product types, payment gateways, s
 ### Claude Code Plugin Marketplace
 
 ```bash
-/plugin install https://github.com/xonack/claude-skill-wp-woocommerce
+/plugin install https://github.com/xonack/wp-woocommerce-claude-skill
 ```
 
 ### Manual Installation
@@ -30,7 +30,7 @@ Once installed, the skill activates automatically when working on relevant WordP
 ## Structure
 
 ```
-claude-skill-wp-woocommerce/
+wp-woocommerce-claude-skill/
 ├── README.md
 ├── LICENSE
 ├── .claude-plugin/

@@ -1,5 +1,5 @@
 {
-  "name": "claude-skill-wp-woocommerce",
+  "name": "wp-woocommerce-claude-skill",
   "version": "1.0.0",
   "description": "WooCommerce development skill covering custom product types, payment gateways, shipping methods, HPOS, REST API extensions, cart/checkout customization, and Blocks integration.",
   "skills": [
